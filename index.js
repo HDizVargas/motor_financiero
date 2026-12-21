@@ -1,0 +1,1 @@
+import {numeroFinito} from './lib/validaciones.js';
