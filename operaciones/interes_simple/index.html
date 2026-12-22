@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interes simple</title>
+</head>
+<body>
+    <a href="../../index.html">Volver al inicio</a>
+    <h1>Interes simple</h1>
+    <form id="formulario">
+        <label for="capital-inicial">Capital inicial</label>
+        <input type="text" name="capital-inicial" id="capital-inicial">
+        <label for="tasa-anual">Tasa anual (en %)</label>
+        <input type="text" name="tasa-anual" id="tasa-anual">
+        <label for="años">Tiempo (en años)</label>
+        <input type="text" name="años" id="años">
+        <button type="submit">Calcular</button>
+    </form>
+    <p id="error-msg"></p>
+    <div id="resultado"></div>
+    <div id="historial-operaciones"></div>
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Capital inicial</th>
+                <th>Tasa anual</th>
+                <th>Tiempo (Años)</th>
+                <th>Interes</th>
+                <th>Total</th>
+                <th>Fecha</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+        </tbody>
+    </table>
+    <script type="module" src="index.js"></script>
+</body>
+</html>
