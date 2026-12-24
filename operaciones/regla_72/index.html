@@ -6,6 +6,28 @@
     <title>Regla del 72</title>
 </head>
 <body>
-    
+    <a href="../../index.html">Volver al inicio</a>
+    <h1>Regla del 72</h1>
+    <form id="formulario">
+        <label for="tasa-anual">Tasa anual</label>
+        <input type="number" name="tasa-anual" id="tasa-anual">
+        <button type="submit">Calcular</button>
+    </form>
+    <p id="error-msg"></p>
+    <div id="resultado"></div>
+    <div id="historial-operaciones"></div>
+    <table>
+        <thead>
+            <tr>
+                <th>Nº</th>
+                <th>Tasa anual</th>
+                <th>Años estimados</th>
+                <th>Fecha</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+        </tbody>
+    </table>
+    <script type="module" src="/operaciones/regla_72/index.js"></script>
 </body>
 </html>
