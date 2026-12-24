@@ -1,41 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
     <title>Aportación periódica</title>
 </head>
+
 <body>
-    <a href="../../index.html">Volver al inicio</a>
-    <h1>Aportación periódica</h1>
-    <form id="formulario">
-        <label for="aporte-mensual">Aporte menusal</label>
-        <input type="number" name="aporte-mensual" id="aporte-mensual">
-        <label for="tasa-anual">Tasa anual (en %)</label>
-        <input type="number" name="tasa-anual" id="tasa-anual">
-        <label for="meses">Tiempo (en meses)</label>
-        <input type="number" name="meses" id="meses">
-        <button type="submit">Calcular</button>
-    </form>
-    <p id="error-msg"></p>
-    <div id="resultado"></div>
-    <div id="historial-operaciones"></div>
+    <header class="site-header">
+        <div class="gradient"></div>
+        <div class="header-content">
+            <a href="/index.html">
+                <img class="logo" src="/logo.png" alt="Logo de FLEECA">
+            </a>
+        </div>
+    </header>
+
+    <div class="content">
+        <a class="back" href="../../index.html">Volver al inicio</a>
+        <h1>Aportación periódica</h1>
+        <p class="info">Calcula cuánto podrías juntar si, además de empezar o no con una hucha, vas metiendo una
+            cantidad fija cada mes.
+            Ayuda a convertir un hábito mensual en una meta concreta
+            .</p>
+        <form id="formulario">
+            <label for="aporte-mensual">Aporte menusal</label>
+            <input type="number" name="aporte-mensual" id="aporte-mensual">
+            <label for="tasa-anual">Tasa anual (en %)</label>
+            <input type="number" name="tasa-anual" id="tasa-anual">
+            <label for="meses">Tiempo (en meses)</label>
+            <input type="number" name="meses" id="meses">
+            <button type="submit">Calcular</button>
+        </form>
+        <p id="error-msg"></p>
+        <div id="resultado"></div>
+        <div class="table">
     <table>
-        <thead>
-            <tr>
-                <th>Nº</th>
-                <th>Aporte mensual</th>
-                <th>Tasa anual</th>
-                <th>Tiempo (Meses)</th>
-                <th>Aportado</th>
-                <th>Interes</th>
-                <th>Total</th>
-                <th>Fecha</th>
-            </tr>
-        </thead>
-        <tbody id="tbody">
-        </tbody>
-    </table>
+            <thead>
+                <tr>
+                    <th>Nº</th>
+                    <th>Aporte mensual</th>
+                    <th>Tasa anual</th>
+                    <th>Tiempo (Meses)</th>
+                    <th>Aportado</th>
+                    <th>Interes</th>
+                    <th>Total</th>
+                    <th>Fecha</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+            </tbody>
+        </table>
+</div>
+    </div>
     <script type="module" src="/operaciones/aportacion_periodica/index.js"></script>
 </body>
+
 </html>

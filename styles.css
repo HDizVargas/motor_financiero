@@ -1,0 +1,143 @@
+/* Global */
+
+:root {
+    --bg-color: #E8E8E8;
+    --dark-green: #0F4A24;
+    --light-green: #4BAB64;
+    --grey: #AAB0B0;
+    --error: #ff0011;
+}
+
+html, body {
+    margin: 0;
+    background-color: var(--bg-color);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.gradient {
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(to bottom, var(--dark-green), var(--light-green));
+    
+}
+.logo {
+    width: 140px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.header-content {
+    margin: 0 8px 24px 8px;
+    padding: 8px;
+    border-bottom: 2px solid var(--dark-green);
+}
+
+/* Home */
+.menu {
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.item {
+    border: 1px solid var(--dark-green);
+    border-radius: 4px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top, var(--light-green) 40%, var(--dark-green));
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.item:hover {
+    text-decoration: underline;
+}
+
+/* Operaciones */
+.content{
+    padding: 0 24px;
+}
+
+.content h1 {
+    width: fit-content;
+    border-bottom: 1px solid var(--dark-green);
+}
+
+.back {
+    text-decoration: none;
+    color: var(--dark-green);
+}
+.back:hover {
+    text-decoration: underline;
+}
+#formulario {
+    gap: 4px;
+    display: flex;
+    flex-direction: column;
+}
+#formulario input {
+    margin-bottom: 8px;
+    height: 36px;
+    border-radius: 4px;
+    border: 1px solid var(--dark-green);
+    font-size: large;
+
+}
+#formulario label {
+    text-decoration: underline var(--dark-green);
+}
+#formulario button {
+     border: 1px solid var(--dark-green);
+    border-radius: 4px;
+    padding: 16px;
+    background: radial-gradient(circle at top, var(--light-green) 40%, var(--dark-green));
+    font-weight: bold;
+    color: white;
+}
+#error-msg {
+    color: var(--error);
+}
+#resultado {
+    border: .5px solid var(--light-green); 
+    border-radius: 4px;
+    background-color: #ffffff;
+    margin-bottom: 16px;
+}
+#resultado p {
+    margin: 16px;
+}
+.table {
+    width: 100%;
+    max-width: 100%;
+    overflow: scroll;
+}
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table thead tr {
+    background: linear-gradient(to bottom, var(--grey), var(--bg-color));
+}
+.table th {
+    text-align: center;
+    border: none;
+    padding: 16px;
+}
+.table tbody tr {
+    border-bottom: 2px solid var(--bg-color);
+}
+.table tbody tr:hover {
+    background-color: var(--error);
+}
+
+.table td {
+    padding: 8px;
+    text-align: center;
+    background-color: var(--light-green);
+}
