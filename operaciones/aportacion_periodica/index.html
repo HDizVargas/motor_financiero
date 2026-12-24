@@ -7,5 +7,35 @@
 </head>
 <body>
     <a href="../../index.html">Volver al inicio</a>
+    <h1>Aportación periódica</h1>
+    <form id="formulario">
+        <label for="aporte-mensual">Aporte menusal</label>
+        <input type="number" name="aporte-mensual" id="aporte-mensual">
+        <label for="tasa-anual">Tasa anual (en %)</label>
+        <input type="number" name="tasa-anual" id="tasa-anual">
+        <label for="meses">Tiempo (en meses)</label>
+        <input type="number" name="meses" id="meses">
+        <button type="submit">Calcular</button>
+    </form>
+    <p id="error-msg"></p>
+    <div id="resultado"></div>
+    <div id="historial-operaciones"></div>
+    <table>
+        <thead>
+            <tr>
+                <th>Nº</th>
+                <th>Aporte mensual</th>
+                <th>Tasa anual</th>
+                <th>Tiempo (Meses)</th>
+                <th>Aportado</th>
+                <th>Interes</th>
+                <th>Total</th>
+                <th>Fecha</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+        </tbody>
+    </table>
+    <script type="module" src="/operaciones/aportacion_periodica/index.js"></script>
 </body>
 </html>

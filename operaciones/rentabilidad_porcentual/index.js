@@ -26,8 +26,9 @@ formulario.addEventListener("submit", (ev) => {
     try {
         const calculo = calcularROI(campos.capitalInvertido, campos.valorActual);
         const nuevoRegistro = {
-            ...campos,
-            ...calculo,
+            capitalInvertido: `${campos.capitalInvertido}€`,
+            valorActual: `${campos.valorActual}€`,
+            beneficio: `${calculo.beneficio}€`,
             roi: `${calculo.roi}%`
         };
 
