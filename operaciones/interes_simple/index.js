@@ -1,4 +1,4 @@
-import { calcularInteresSimple } from "../../lib/calculos.js";
+import { calcularInteres } from "../../lib/calculos.js";
 import { añadirRegistro } from "../../lib/functions.js";
 
 // Elementos del DOM
@@ -14,7 +14,7 @@ formulario.addEventListener("submit", (ev) => {
     // Evita la recarga de la página
     ev.preventDefault();
     // Limpia el mensaje de error
-    errorMsg.textContent = '';
+    errorMsg.textContent = "";
 
     // Recogida de datos de los campos del formulario
     const datos = new FormData(formulario);
@@ -26,22 +26,25 @@ formulario.addEventListener("submit", (ev) => {
 
     // Operación de interes simple
     try {
-        const calculo = calcularInteresSimple(campos.capitalInicial, campos.tasaAnual, campos.años);
+        const calculo = calcularInteres(campos.capitalInicial, campos.tasaAnual, campos.años, "simple");
         const nuevoRegistro = {
-            ...campos,
-            ...calculo
+            capitalInicial: `${campos.capitalInicial}€`,
+            tasaAnual: `${campos.tasaAnual}%`,
+            años: campos.años,
+            interes: `${calculo.interes}€`,
+            total: `${calculo.total}€`
         };
 
         resultadosDiv.innerHTML = `
-            <p>Intereses: ${calculo.interes}</p>
-            <p>Total: ${calculo.total}</p>
+            <p>Intereses: ${calculo.interes}€</p>
+            <p>Total: ${calculo.total}€</p>
         `;
 
         añadirRegistro(nuevoRegistro, historial, tbody);
         
     } catch (error) {
         // Mensajes de error del formulario
-        resultadosDiv.innerHTML = '';
+        resultadosDiv.innerHTML = "";
         errorMsg.textContent = error.message;
     }
 });
