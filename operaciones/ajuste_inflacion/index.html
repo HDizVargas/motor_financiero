@@ -6,6 +6,35 @@
     <title>Ajuste de inflación</title>
 </head>
 <body>
-    
+    <a href="../../index.html">Volver al inicio</a>
+    <h1>Ajuste de inflación</h1>
+    <form id="formulario">
+        <label for="capital-futuro">Capital futuro</label>
+        <input type="number" name="capital-futuro" id="capital-futuro">
+        <label for="inflacion-anual">Inflación anual (en %)</label>
+        <input type="number" name="inflacion-anual" id="inflacion-anual">
+        <label for="años">Tiempo transcurrido (en años)</label>
+        <input type="number" name="años" id="años">
+        <button type="submit">Calcular</button>
+    </form>
+    <p id="error-msg"></p>
+    <div id="resultado"></div>
+    <div id="historial-operaciones"></div>
+    <table>
+        <thead>
+            <tr>
+                <th>Nº</th>
+                <th>Capital futuro</th>
+                <th>Inflación anual</th>
+                <th>Tiempo transcurrido (Años)</th>
+                <th>Poder adquisitivo real</th>
+                <th>Perdida</th>
+                <th>Fecha</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+        </tbody>
+    </table>
+    <script type="module" src="/operaciones/ajuste_inflacion/index.js"></script>
 </body>
 </html>
